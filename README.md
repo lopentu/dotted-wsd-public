@@ -11,6 +11,13 @@ University), published in *Natural Language Processing* 32(4), 451–469
 > **Publication:** Chen, Lian, and Hsieh (2026), *Natural Language Processing*
 > 32(4), 451–469. <https://doi.org/10.1017/nlp.2026.10033>
 
+> **Tagging text:** To tag Taiwan Mandarin text with Chinese Wordnet senses
+> using the released encoder models, use the
+> [CwnSenseTagger](https://github.com/lopentu/CwnSenseTagger) package
+> (`pip install CwnSenseTagger`; see its
+> [documentation](https://lopentu.github.io/CwnSenseTagger/)). This repository
+> contains the code for reproducing the article's experiments.
+
 ## Abstract
 
 This study investigates the nuanced challenges of fine-grained Word Sense
