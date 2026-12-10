@@ -14,7 +14,8 @@ University), published in *Natural Language Processing* 32(4), 451–469
 > **Tagging text:** To tag Taiwan Mandarin text with Chinese Wordnet senses
 > using the released encoder models, use the
 > [CwnSenseTagger](https://github.com/lopentu/CwnSenseTagger) package
-> (`pip install CwnSenseTagger`; see its
+> (`pip install CwnSenseTagger`, from
+> [PyPI](https://pypi.org/project/CwnSenseTagger/); see its
 > [documentation](https://lopentu.github.io/CwnSenseTagger/)). This repository
 > contains the code for reproducing the article's experiments.
 
